@@ -1,0 +1,4 @@
+# Woerter des Programms Uebersetzungen (Unicode MessageFormat 2), ein Eintrag je Schluessel in forms/. Quelle der Wahrheit; `fs-release pack-texts` packt sie.
+translations-title = FreeSynergy Uebersetzungen
+translations-empty-title = Keine Texte
+translations-empty-text = Noch kein Programm hat seine Texte abgegeben.

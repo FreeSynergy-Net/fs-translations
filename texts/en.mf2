@@ -1,0 +1,4 @@
+# Words of the translations program (Unicode MessageFormat 2), one entry per key used in forms/. Source of truth; `fs-release pack-texts` packs it.
+translations-title = FreeSynergy Translations
+translations-empty-title = No texts
+translations-empty-text = No program has handed in its texts yet.

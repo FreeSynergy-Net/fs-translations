@@ -1,0 +1,36 @@
+# Blueprint of fs-translations (schema 2). Data-only package (rule 12: a program holds descriptions only).
+# The shown texts and their languages are owned by the module translation (repo fs-module-translation): one record per named text, every language inside.
+# Slice L1 (22.12.2026): the list of texts by name and one text as a record with its languages (read only); no import, export, merge or translation.choose yet (they wait for the module's natives and formats).
+schema = 2
+
+[program]
+name = "translations"
+version = "0.0.1"
+starter_min = "0.14.0"
+skeleton = "0.1.0"
+capability = "translations"
+categories = ["Office", "Languages"]
+summary = { en = "The words of your programs, in every language", de = "Die Wörter deiner Programme, in jeder Sprache" }
+description = { en = "Shows the texts the programs show, by name, and for one text every language it exists in. Today it is read only. Finding missing and outdated texts, importing and exporting translations and choosing in a conflict come with the module's next parts.", de = "Zeigt die Texte, die die Programme anzeigen, nach Namen, und zu einem Text jede Sprache, in der es ihn gibt. Heute nur lesbar. Fehlende und veraltete Texte finden, Übersetzungen einlesen und ausgeben und in einem Konflikt wählen kommen mit den nächsten Teilen des Moduls." }
+
+[contract]
+version = "0.1"
+id = "0xfc61d073fdf1e21d"
+provides = []
+
+[ci]
+release = "fad781c450785426de89849b8bf147caaa6f0428"
+
+[[module]]
+name = "translation"
+kind = "standard"
+version = "0.0.1"
+
+[[type]]
+name = "ShownText"
+module = "translation"
+
+[[frontend]]
+standard = "translations-list"
+layout = "forms/L-F1-texts.toml"
+covers = "all"
